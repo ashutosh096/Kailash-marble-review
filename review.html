@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Shri Kailash Marble - Review Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Google Forms Design System */
+        :root {
+            --gf-primary: #673ab7;
+            --gf-primary-dark: #512da8;
+            --gf-primary-light: #ede7f6;
+            --gf-primary-soft: #f3e8fd;
+            --gf-bg: #f0ebf8;
+            --gf-card-bg: #ffffff;
+            --gf-border: #dadce0;
+            --gf-border-focus: #673ab7;
+            --gf-text-dark: #202124;
+            --gf-text-gray: #5f6368;
+            --gf-text-muted: #70757a;
+            --gf-required: #d93025;
+            --gf-success-bg: #e6f4ea;
+            --gf-success-text: #137333;
+            --gf-success-border: #ceead6;
+            --gf-warn-bg: #fef7e0;
+            --gf-warn-text: #b06000;
+            --gf-warn-border: #fdd663;
+            --gf-star-active: #f4b400;
+            --gf-star-inactive: #dadce0;
+            --radius-card: 8px;
+            --radius-btn: 4px;
+            --radius-chip: 4px;
+            --shadow-card: 0 1px 3px rgba(60, 64, 67, 0.12), 0 1px 2px rgba(60, 64, 67, 0.24);
+            --shadow-btn: 0 1px 2px 0 rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: rgba(103, 58, 183, 0.12);
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--gf-bg);
+            color: var(--gf-text-dark);
+            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.5;
+            min-height: 100%;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 12px 10px 48px;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        /* Header Card */
+        .header-card {
+            background: var(--gf-card-bg);
+            border: 1px solid var(--gf-border);
+            border-top: 10px solid var(--gf-primary);
+            border-radius: var(--radius-card);
+            box-shadow: var(--shadow-card);
+            padding: 22px 20px 18px;
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        .header-top-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .form-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: var(--gf-primary);
+            background: var(--gf-primary-soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+            letter-spacing: 0.02em;
+        }
+
+        .form-badge svg {
+            width: 14px;
+            height: 14px;
+            fill: var(--gf-primary);
+        }
+
+        /* Language Toggle - Google style */
+        .lang-toggle {
+            display: inline-flex;
+            background: #f1f3f4;
+            border-radius: 999px;
+            padding: 2px;
+            gap: 2px;
+        }
+
+        .lang-btn {
+            border: none;
+            background: transparent;
+            color: var(--gf-text-gray);
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 500;
+            padding: 5px 10px;
+            min-height: 30px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .lang-btn[aria-pressed="true"] {
+            background: var(--gf-primary);
+            color: #ffffff;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-title {
+            margin: 0 0 6px;
+            font-size: 1.65rem;
+            font-weight: 500;
+            line-height: 1.25;
+            color: var(--gf-text-dark);
+            letter-spacing: -0.01em;
+        }
+
+        .form-desc {
+            margin: 0 0 14px;
+            font-size: 0.88rem;
+            color: var(--gf-text-gray);
+            line-height: 1.45;
+        }
+
+        .form-divider {
+            height: 1px;
+            background: var(--gf-border);
+            margin: 12px 0 10px;
+        }
+
+        .req-legend {
+            font-size: 0.82rem;
+            color: var(--gf-required);
+            margin: 0;
+            font-weight: 400;
+        }
+
+        /* Rating status pill on header */
+        .active-rating-pill {
+            display: none;
+            align-items: center;
+            gap: 6px;
+            margin-top: 10px;
+            padding: 6px 12px;
+            background: #fff8e1;
+            border: 1px solid #ffe082;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #795548;
+        }
+
+        .active-rating-pill.visible {
+            display: inline-flex;
+        }
+
+        /* Question Cards */
+        .question-card {
+            background: var(--gf-card-bg);
+            border: 1px solid var(--gf-border);
+            border-left: 5px solid var(--gf-primary);
+            border-radius: var(--radius-card);
+            box-shadow: var(--shadow-card);
+            padding: 22px 20px 20px;
+            margin-bottom: 12px;
+            display: none;
+            animation: gfFadeIn 0.2s ease-out;
+        }
+
+        .question-card.active {
+            display: block;
+        }
+
+        @keyframes gfFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .q-header {
+            margin-bottom: 16px;
+        }
+
+        .q-title {
+            margin: 0 0 4px;
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: var(--gf-text-dark);
+            line-height: 1.35;
+        }
+
+        .req-star {
+            color: var(--gf-required);
+            margin-left: 2px;
+            font-weight: 700;
+        }
+
+        .q-subtitle {
+            margin: 0;
+            font-size: 0.84rem;
+            color: var(--gf-text-gray);
+        }
+
+        /* Star Rating in Google Form linear scale style */
+        .linear-scale-container {
+            margin: 18px 0 14px;
+            padding: 12px 6px;
+            background: #faf8fd;
+            border: 1px solid #ebe5f5;
+            border-radius: 8px;
+        }
+
+        .star-scale-row {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .star-choice {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 8px 6px;
+            border-radius: 8px;
+            transition: transform 0.1s ease, background-color 0.15s ease;
+            touch-action: manipulation;
+            flex: 1;
+            min-height: 64px;
+        }
+
+        .star-choice:active {
+            transform: scale(0.92);
+            background: rgba(103, 58, 183, 0.08);
+        }
+
+        .star-choice svg {
+            width: 36px;
+            height: 36px;
+            fill: var(--gf-star-inactive);
+            transition: fill 0.15s ease, transform 0.15s ease;
+            filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.08));
+        }
+
+        .star-choice.active svg,
+        .star-choice.hovered svg {
+            fill: var(--gf-star-active);
+            transform: scale(1.08);
+        }
+
+        .star-num {
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--gf-text-gray);
+        }
+
+        .star-choice.active .star-num {
+            color: var(--gf-primary-dark);
+            font-weight: 700;
+        }
+
+        .scale-labels {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 10px 0;
+            font-size: 0.78rem;
+            color: var(--gf-text-muted);
+            border-top: 1px dashed #e2dbf0;
+            margin-top: 8px;
+        }
+
+        .star-hint-text {
+            text-align: center;
+            font-size: 0.84rem;
+            color: var(--gf-text-gray);
+            margin: 10px 0 0;
+            font-style: italic;
+        }
+
+        .honesty-box {
+            margin-top: 16px;
+            padding: 10px 14px;
+            background: #f8f9fa;
+            border-left: 3px solid #bdc1c6;
+            border-radius: 0 4px 4px 0;
+            font-size: 0.82rem;
+            color: var(--gf-text-gray);
+            line-height: 1.4;
+        }
+
+        /* Google Forms Checkbox Options */
+        .gf-options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .gf-option-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 14px;
+            background: #ffffff;
+            border: 1px solid var(--gf-border);
+            border-radius: 6px;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.12s ease;
+            min-height: 48px;
+            touch-action: manipulation;
+        }
+
+        .gf-option-item:active {
+            background-color: var(--gf-primary-soft);
+        }
+
+        .gf-option-item[aria-checked="true"] {
+            background-color: var(--gf-primary-soft);
+            border-color: var(--gf-primary);
+        }
+
+        /* Checkbox Icon - Google Form square checkbox */
+        .gf-checkbox-icon {
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--gf-text-gray);
+            border-radius: 3px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: all 0.15s ease;
+            background: #ffffff;
+        }
+
+        .gf-option-item[aria-checked="true"] .gf-checkbox-icon {
+            background: var(--gf-primary);
+            border-color: var(--gf-primary);
+        }
+
+        .gf-checkbox-icon svg {
+            width: 14px;
+            height: 14px;
+            fill: #ffffff;
+            display: none;
+        }
+
+        .gf-option-item[aria-checked="true"] .gf-checkbox-icon svg {
+            display: block;
+        }
+
+        .gf-option-label {
+            font-size: 0.94rem;
+            font-weight: 400;
+            color: var(--gf-text-dark);
+            line-height: 1.35;
+        }
+
+        .gf-option-item[aria-checked="true"] .gf-option-label {
+            font-weight: 500;
+            color: var(--gf-primary-dark);
+        }
+
+        /* Review Textarea in Google Form paragraph style */
+        .gf-textarea-wrap {
+            margin: 14px 0 10px;
+        }
+
+        .gf-textarea-label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--gf-text-gray);
+            margin-bottom: 6px;
+        }
+
+        .gf-textarea {
+            width: 100%;
+            min-height: 120px;
+            padding: 12px 14px;
+            font-family: inherit;
+            font-size: 1rem;
+            line-height: 1.5;
+            color: var(--gf-text-dark);
+            background: #ffffff;
+            border: 1px solid var(--gf-border);
+            border-radius: 4px;
+            resize: vertical;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .gf-textarea:focus {
+            outline: none;
+            border-color: var(--gf-primary);
+            box-shadow: 0 0 0 1px var(--gf-primary);
+        }
+
+        .gf-textarea-hint {
+            font-size: 0.78rem;
+            color: var(--gf-text-muted);
+            margin: 6px 0 16px;
+        }
+
+        /* Google Forms Navigation Buttons */
+        .gf-nav-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid #f1f3f4;
+        }
+
+        .gf-btn {
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 500;
+            letter-spacing: 0.015em;
+            padding: 10px 22px;
+            min-height: 44px;
+            border-radius: var(--radius-btn);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-decoration: none;
+            transition: all 0.15s ease;
+            touch-action: manipulation;
+        }
+
+        .gf-btn:active {
+            transform: scale(0.98);
+        }
+
+        .gf-btn-primary {
+            background-color: var(--gf-primary);
+            color: #ffffff;
+            border: none;
+            box-shadow: var(--shadow-btn);
+            font-weight: 500;
+        }
+
+        .gf-btn-primary:hover,
+        .gf-btn-primary:focus {
+            background-color: var(--gf-primary-dark);
+            box-shadow: 0 2px 4px rgba(60, 64, 67, 0.35);
+        }
+
+        .gf-btn-text {
+            background: transparent;
+            color: var(--gf-primary);
+            border: none;
+            padding: 10px 14px;
+        }
+
+        .gf-btn-text:hover {
+            background: var(--gf-primary-soft);
+        }
+
+        .gf-btn-outline {
+            background: #ffffff;
+            color: var(--gf-text-dark);
+            border: 1px solid var(--gf-border);
+        }
+
+        .gf-btn-outline:hover {
+            background: #f8f9fa;
+        }
+
+        .gf-btn-full {
+            width: 100%;
+        }
+
+        .gf-actions-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        /* Post to Google primary CTA button */
+        .gf-btn-google {
+            background: #1a73e8;
+            color: #ffffff;
+            border: none;
+            font-size: 0.96rem;
+            font-weight: 500;
+            min-height: 48px;
+            box-shadow: var(--shadow-btn);
+        }
+
+        .gf-btn-google:hover {
+            background: #1557b0;
+        }
+
+        .gf-btn-google svg {
+            width: 18px;
+            height: 18px;
+            fill: #ffffff;
+        }
+
+        /* Status & Feedback Alerts */
+        .gf-alert {
+            display: none;
+            margin-top: 14px;
+            padding: 12px 14px;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            line-height: 1.45;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .gf-alert.visible {
+            display: flex;
+        }
+
+        .gf-alert-success {
+            background-color: var(--gf-success-bg);
+            color: var(--gf-success-text);
+            border: 1px solid var(--gf-success-border);
+        }
+
+        .gf-alert-warn {
+            background-color: var(--gf-warn-bg);
+            color: var(--gf-warn-text);
+            border: 1px solid var(--gf-warn-border);
+        }
+
+        .gf-alert svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .gf-private-box {
+            display: none;
+            margin-top: 14px;
+            padding: 12px 14px;
+            background: #fff8e1;
+            border: 1px solid #ffe082;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            color: #5d4037;
+        }
+
+        .gf-private-box.visible {
+            display: block;
+        }
+
+        .gf-private-box a {
+            color: #2e7d32;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        .gf-note {
+            margin: 12px 0 0;
+            font-size: 0.78rem;
+            color: var(--gf-text-muted);
+            text-align: center;
+        }
+
+        /* Bottom Progress & Google Forms Footer */
+        .gf-bottom-bar {
+            margin-top: 16px;
+            padding: 0 4px;
+        }
+
+        .gf-progress-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--gf-text-gray);
+        }
+
+        .gf-progress-track {
+            width: 100%;
+            height: 6px;
+            background: #dadce0;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .gf-progress-fill {
+            height: 100%;
+            width: 25%;
+            background: var(--gf-primary);
+            border-radius: 999px;
+            transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Realistic Google Forms Footer */
+        .gf-footer {
+            margin-top: 32px;
+            text-align: center;
+            font-size: 0.75rem;
+            color: var(--gf-text-muted);
+            line-height: 1.5;
+        }
+
+        .gf-footer a {
+            color: var(--gf-text-muted);
+            text-decoration: underline;
+        }
+
+        .gf-branding {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 10px;
+            font-size: 0.98rem;
+            font-weight: 500;
+            color: var(--gf-text-gray);
+            letter-spacing: -0.01em;
+        }
+
+        .gf-branding svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        /* Accessibility Focus Visible */
+        button:focus-visible,
+        a:focus-visible,
+        textarea:focus-visible {
+            outline: 2px solid var(--gf-primary);
+            outline-offset: 2px;
+        }
+
+        /* Mobile fine-tuning */
+        @media (max-width: 480px) {
+            body {
+                padding: 8px 8px 36px;
+            }
+
+            .header-card {
+                padding: 18px 14px 14px;
+            }
+
+            .form-title {
+                font-size: 1.4rem;
+            }
+
+            .question-card {
+                padding: 18px 14px 16px;
+            }
+
+            .star-choice svg {
+                width: 32px;
+                height: 32px;
+            }
+
+            .gf-option-item {
+                padding: 11px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <!-- HEADER CARD (Google Form Title & Language) -->
+        <header class="header-card">
+            <div class="header-top-row">
+                <span class="form-badge">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
+                    </svg>
+                    Google Review Form
+                </span>
+
+                <div class="lang-toggle" role="group" aria-label="Language selector">
+                    <button type="button" class="lang-btn" data-lang="hinglish" aria-pressed="true">Hinglish</button>
+                    <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिंदी</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+                </div>
+            </div>
+
+            <h1 id="shopNameHeading" class="form-title">Shri Kailash Marble</h1>
+            <p id="shopLocationText" class="form-desc">Panki - Kalyanpur Road, Awas Vikas 3, Kanpur, Uttar Pradesh</p>
+
+            <div class="form-divider"></div>
+            <p id="reqLegend" class="req-legend">* Indicates required question</p>
+
+            <div id="activeRatingPill" class="active-rating-pill">
+                <span>⭐</span>
+                <span id="activeRatingText">5 / 5 Star selected</span>
+            </div>
+        </header>
+
+        <!-- QUESTION 1: Star Rating -->
+        <section id="step1Card" class="question-card active" aria-labelledby="q1Title">
+            <div class="q-header">
+                <h2 id="q1Title" class="q-title">Aapka experience batayein<span class="req-star">*</span></h2>
+                <p id="q1Subtitle" class="q-subtitle">Star par tap karein (sirf 30 second lagenge)</p>
+            </div>
+
+            <div class="linear-scale-container">
+                <div id="starsScaleRow" class="star-scale-row" role="radiogroup" aria-label="Rating scale"></div>
+                <div class="scale-labels">
+                    <span id="scaleLabelLow">1 (Kharab)</span>
+                    <span id="scaleLabelHigh">5 (Bahut badhiya)</span>
+                </div>
+            </div>
+
+            <p id="s1StarHint" class="star-hint-text">Rating chunte hi aage badhein</p>
+
+            <div id="s1Honesty" class="honesty-box">
+                Sirf wahi chunein jo aapke saath sach me hua. Koi personal detail nahi li jaati.
+            </div>
+
+            <div class="gf-nav-row" style="justify-content: flex-end;">
+                <button type="button" id="s1NextBtn" class="gf-btn gf-btn-primary" disabled>
+                    <span id="s1NextBtnText">Aage badhein</span>
+                    <svg style="width:16px;height:16px;fill:currentColor;" viewBox="0 0 24 24">
+                        <path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42 5.43 5.43H5v2z" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- QUESTION 2: Items Bought -->
+        <section id="step2Card" class="question-card" aria-labelledby="q2Title">
+            <div class="q-header">
+                <h2 id="q2Title" class="q-title">Aapne kya kharida?</h2>
+                <p id="q2Subtitle" class="q-subtitle">Ek ya zyada chunein (optional)</p>
+            </div>
+
+            <div id="itemsOptionsList" class="gf-options-list" role="group" aria-label="Purchased items"></div>
+
+            <div class="gf-nav-row">
+                <button type="button" id="s2BackBtn" class="gf-btn gf-btn-text">Back</button>
+                <button type="button" id="s2NextBtn" class="gf-btn gf-btn-primary">
+                    <span id="s2NextBtnText">Aage badhein</span>
+                    <svg style="width:16px;height:16px;fill:currentColor;" viewBox="0 0 24 24">
+                        <path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42 5.43 5.43H5v2z" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- QUESTION 3: Feedback Points -->
+        <section id="step3Card" class="question-card" aria-labelledby="q3Title">
+            <div class="q-header">
+                <h2 id="q3Title" class="q-title">Kya achha laga?<span class="req-star">*</span></h2>
+                <p id="q3Subtitle" class="q-subtitle">Jo sach me laga, wahi chunein</p>
+            </div>
+
+            <div id="feedbackOptionsList" class="gf-options-list" role="group" aria-label="Feedback options"></div>
+
+            <div class="gf-nav-row">
+                <button type="button" id="s3BackBtn" class="gf-btn gf-btn-text">Back</button>
+                <button type="button" id="s3NextBtn" class="gf-btn gf-btn-primary">
+                    <span id="s3NextBtnText">Review banayein</span>
+                    <svg style="width:16px;height:16px;fill:currentColor;" viewBox="0 0 24 24">
+                        <path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42 5.43 5.43H5v2z" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- QUESTION 4: Review Preview & Post -->
+        <section id="step4Card" class="question-card" aria-labelledby="q4Title">
+            <div class="q-header">
+                <h2 id="q4Title" class="q-title">Aapka review taiyaar hai</h2>
+                <p id="q4Subtitle" class="q-subtitle">Niche bana review padhein aur aasaani se post karein</p>
+            </div>
+
+            <div class="gf-textarea-wrap">
+                <label for="reviewTextarea" id="s4Label" class="gf-textarea-label">Review text (badal sakte
+                    hain):</label>
+                <textarea id="reviewTextarea" class="gf-textarea" rows="4"></textarea>
+                <p id="s4EditHint" class="gf-textarea-hint">Aap upar likhe shabd apni pasand se edit kar sakte hain.</p>
+            </div>
+
+            <div class="gf-actions-stack">
+                <button type="button" id="copyPostBtn" class="gf-btn gf-btn-google gf-btn-full">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-5-5 1.41-1.41L11 14.17l7.59-7.59L20 8l-9 9z" />
+                    </svg>
+                    <span id="copyPostBtnText">Copy karke Google par post karein</span>
+                </button>
+
+                <div style="display:flex; gap:10px;">
+                    <button type="button" id="regenBtn" class="gf-btn gf-btn-outline" style="flex:1;">
+                        <svg style="width:16px;height:16px;fill:currentColor;" viewBox="0 0 24 24">
+                            <path
+                                d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" />
+                        </svg>
+                        <span id="regenBtnText">Dobara banayein</span>
+                    </button>
+                    <button type="button" id="s4BackBtn" class="gf-btn gf-btn-text" style="flex-shrink:0;">Back</button>
+                </div>
+            </div>
+
+            <!-- Copy Success / Alert Banner -->
+            <div id="statusMsg" class="gf-alert gf-alert-success" role="status" aria-live="polite">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                </svg>
+                <span id="statusMsgText"></span>
+            </div>
+
+            <!-- Direct Google fallback link -->
+            <div id="directLinkFallback" style="display:none; margin-top:12px;">
+                <a id="directGoogleLink" class="gf-btn gf-btn-outline gf-btn-full" href="#" target="_blank"
+                    rel="noopener noreferrer">
+                    Google Review page kholein
+                </a>
+            </div>
+
+            <!-- Optional Private WhatsApp feedback for 1 to 3 stars -->
+            <div id="privateFeedbackBox" class="gf-private-box">
+                <span id="privateFeedbackText">Aap humein seedha bhi bata sakte hain: </span>
+                <a id="whatsappLink" href="#" target="_blank" rel="noopener noreferrer">WhatsApp par message karein</a>
+            </div>
+
+            <p id="s4SigninNote" class="gf-note">Google par review post karne ke liye sign in zaruri hai.</p>
+        </section>
+
+        <!-- BOTTOM PROGRESS BAR -->
+        <div class="gf-bottom-bar">
+            <div class="gf-progress-row">
+                <span id="progressLabel" aria-live="polite">Page 1 of 4</span>
+                <button type="button" id="clearFormBtn" class="gf-btn-text"
+                    style="padding:0; font-size:0.78rem; text-decoration:underline; cursor:pointer;">
+                    Clear form
+                </button>
+            </div>
+            <div class="gf-progress-track" aria-hidden="true">
+                <div id="progressFill" class="gf-progress-fill"></div>
+            </div>
+        </div>
+
+        <!-- AUTHENTIC GOOGLE FORMS FOOTER -->
+        <footer class="gf-footer">
+            <div>Never submit passwords through Google Forms.</div>
+            <div style="margin-top: 4px;">
+                This form was created for Shri Kailash Marble customer feedback.
+            </div>
+            <div class="gf-branding">
+                <svg viewBox="0 0 24 24">
+                    <path fill="#7248B9"
+                        d="M19.5 3h-15C3.12 3 2 4.12 2 5.5v13C2 19.88 3.12 21 4.5 21h15c1.38 0 2.5-1.12 2.5-2.5v-13C22 4.12 20.88 3 19.5 3z" />
+                    <path fill="#ffffff"
+                        d="M8.5 7h7c.28 0 .5.22.5.5s-.22.5-.5.5h-7c-.28 0-.5-.22-.5-.5s.22-.5.5-.5zm0 3h7c.28 0 .5.22.5.5s-.22.5-.5.5h-7c-.28 0-.5-.22-.5-.5s.22-.5.5-.5zm0 3h5c.28 0 .5.22.5.5s-.22.5-.5.5h-5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5z" />
+                </svg>
+                Google Forms
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        /* =========================================================================
+           1. SHOP SETTINGS & LINKS
+           ========================================================================= */
+        const GOOGLE_REVIEW_LINK = "https://search.google.com/local/writereview?placeid=ChIJHX4X-tk3nDkRWdl-cNDQQMo";
+        const WHATSAPP_FEEDBACK_LINK = "https://wa.me/91XXXXXXXXXX?text=Namaste%2C%20mujhe%20apne%20visit%20ke%20baare%20mein%20feedback%20dena%20hai.";
+
+        const SHOP_CONFIG = {
+            name: "Shri Kailash Marble",
+            location: "Panki - Kalyanpur Road, Awas Vikas 3, Kanpur, Uttar Pradesh",
+            redirectDelayMs: 1400
+        };
+
+        /* =========================================================================
+           2. ITEMS BOUGHT
+           ========================================================================= */
+        const BOUGHT_ITEMS = [
+            { id: "tiles", hinglish: "Tiles", hi: "टाइल्स", en: "Tiles" },
+            { id: "granite", hinglish: "Granite", hi: "ग्रेनाइट", en: "Granite" },
+            { id: "marble", hinglish: "Marble", hi: "मार्बल", en: "Marble" },
+            { id: "kota", hinglish: "Kota stone", hi: "कोटा स्टोन", en: "Kota stone" },
+            { id: "sanitary", hinglish: "Sanitaryware", hi: "सैनिटरीवेयर", en: "Sanitaryware" },
+            { id: "bathware", hinglish: "Bathware and taps", hi: "बाथवेयर और नल", en: "Bathware and taps" },
+            { id: "cp", hinglish: "CP fittings", hi: "सीपी फिटिंग्स", en: "CP fittings" },
+            { id: "adhesives", hinglish: "Adhesives & Grout", hi: "एडहेसिव और ग्राउट", en: "Adhesives & Grout" },
+            { id: "khaprail", hinglish: "Khaprail", hi: "खपरैल", en: "Khaprail" }
+        ];
+
+        /* =========================================================================
+           3. POSITIVE OPTIONS (4 & 5 Stars)
+           ========================================================================= */
+        const POSITIVE_OPTIONS = [
+            {
+                id: "variety",
+                label: {
+                    hinglish: "Bahut variety mili",
+                    hi: "बहुत वैरायटी मिली",
+                    en: "Good variety"
+                },
+                sentences: {
+                    hinglish: [
+                        "Tiles aur granite ki kaafi variety hai, ek hi jagah sab mil gaya.",
+                        "Bahut saare design dekhne ko mile, pasand karna aasan raha.",
+                        "Good collection, all sizes available."
+                    ],
+                    hi: [
+                        "टाइल्स और ग्रेनाइट की काफी वैरायटी है, एक ही जगह सब मिल गया।",
+                        "बहुत सारे डिज़ाइन देखने को मिले, पसंद करना आसान रहा।",
+                        "अच्छा कलेक्शन है, लगभग सभी साइज मिल गए।"
+                    ],
+                    en: [
+                        "Good variety of tiles and granite, found everything in one place.",
+                        "Plenty of designs to choose from, made selection easy.",
+                        "Good collection, all sizes available."
+                    ]
+                }
+            },
+            {
+                id: "price",
+                label: {
+                    hinglish: "Rate sahi laga",
+                    hi: "रेट सही लगा",
+                    en: "Fair price"
+                },
+                sentences: {
+                    hinglish: [
+                        "Rate ek dum sahi laga, doosri dukaan se better tha.",
+                        "Price reasonable hai, bargaining ki zarurat nahi padi.",
+                        "Fair price for the quality."
+                    ],
+                    hi: [
+                        "रेट एकदम सही लगा, दूसरी दुकान से बेहतर था।",
+                        "दाम वाजिब हैं, मोलभाव की जरूरत नहीं पड़ी।",
+                        "क्वालिटी के हिसाब से रेट सही है।"
+                    ],
+                    en: [
+                        "Rates were reasonable, better than other shops nearby.",
+                        "Prices are fair, no need for much bargaining.",
+                        "Fair price for the quality."
+                    ]
+                }
+            },
+            {
+                id: "quality",
+                label: {
+                    hinglish: "Quality achhi hai",
+                    hi: "क्वालिटी अच्छी है",
+                    en: "Good quality"
+                },
+                sentences: {
+                    hinglish: [
+                        "Maal quality ka hai, finishing achhi hai.",
+                        "Marble ki quality dekh ke mann khush ho gaya.",
+                        "Quality is good, no complaints so far."
+                    ],
+                    hi: [
+                        "माल अच्छी क्वालिटी का है, फिनिशिंग भी बढ़िया है।",
+                        "मार्बल की क्वालिटी देखकर मन खुश हो गया।",
+                        "क्वालिटी अच्छी है, अभी तक कोई शिकायत नहीं।"
+                    ],
+                    en: [
+                        "Material quality is good and the finish looks clean.",
+                        "Very happy with the stone and tile quality.",
+                        "Quality is good, no complaints so far."
+                    ]
+                }
+            },
+            {
+                id: "staff",
+                label: {
+                    hinglish: "Staff ne achhe se samjhaya",
+                    hi: "स्टाफ ने अच्छे से समझाया",
+                    en: "Helpful staff"
+                },
+                sentences: {
+                    hinglish: [
+                        "Staff ka behavior achha hai, sab achhe se dikhaya.",
+                        "Bina pressure ke samjhaya, jo chahiye wahi mila.",
+                        "Helpful staff, patiently showed everything."
+                    ],
+                    hi: [
+                        "स्टाफ का व्यवहार अच्छा है, सब आराम से दिखाया।",
+                        "बिना दबाव के समझाया, जो चाहिए था वही मिला।",
+                        "स्टाफ मददगार है, हर चीज़ तसल्ली से दिखाई।"
+                    ],
+                    en: [
+                        "Staff was polite and showed everything patiently.",
+                        "Explained things clearly without any sales pressure.",
+                        "Helpful staff, patiently showed everything."
+                    ]
+                }
+            },
+            {
+                id: "advice",
+                label: {
+                    hinglish: "Sahi advice mili",
+                    hi: "सही सलाह मिली",
+                    en: "Useful advice"
+                },
+                sentences: {
+                    hinglish: [
+                        "Kitna saaman lagega ye sahi bataya, waste nahi hua.",
+                        "Bathroom ke hisaab se tiles suggest kiye, kaam aaya."
+                    ],
+                    hi: [
+                        "कितना सामान लगेगा यह सही बताया, वेस्ट नहीं हुआ।",
+                        "बाथरूम के हिसाब से सही टाइल्स सुझाए, काम आ गया।"
+                    ],
+                    en: [
+                        "Helped calculate the right quantity so nothing went to waste.",
+                        "Suggested the right tiles for our space, very useful."
+                    ]
+                }
+            },
+            {
+                id: "stock",
+                label: {
+                    hinglish: "Stock ready tha",
+                    hi: "स्टॉक उपलब्ध था",
+                    en: "Ready stock"
+                },
+                sentences: {
+                    hinglish: [
+                        "Jo chahiye tha sab stock me mila, idhar-udhar nahi bhatakna pada.",
+                        "Sanitary aur tiles dono ek jagah mil gaye."
+                    ],
+                    hi: [
+                        "जो चाहिए था सब स्टॉक में मिल गया, इधर-उधर नहीं भटकना पड़ा।",
+                        "सैनिटरी और टाइल्स दोनों एक ही जगह मिल गए।"
+                    ],
+                    en: [
+                        "Everything I needed was in stock, saved a lot of running around.",
+                        "Got both tiles and sanitary items from one place."
+                    ]
+                }
+            },
+            {
+                id: "delivery",
+                label: {
+                    hinglish: "Delivery time par hui",
+                    hi: "डिलीवरी समय पर हुई",
+                    en: "On-time delivery"
+                },
+                sentences: {
+                    hinglish: [
+                        "Delivery time par aayi, maal safe tha.",
+                        "Site par saaman sahi se pahunchaya."
+                    ],
+                    hi: [
+                        "डिलीवरी समय पर आई और सामान सुरक्षित पहुंचा।",
+                        "साइट पर पूरा सामान सही सलामत पहुंचाया।"
+                    ],
+                    en: [
+                        "Delivery arrived on time and everything was safe.",
+                        "Material reached the site on time without any damage."
+                    ]
+                }
+            },
+            {
+                id: "brand",
+                label: {
+                    hinglish: "Original brand ka saaman",
+                    hi: "ओरिजिनल ब्रांड का सामान",
+                    en: "Genuine brands"
+                },
+                sentences: {
+                    hinglish: [
+                        "Brand ka original saaman milta hai, bill bhi pakka.",
+                        "Adhesive aur grout ek dum genuine mila."
+                    ],
+                    hi: [
+                        "ब्रांड का ओरिजिनल सामान मिलता है और पक्का बिल भी।",
+                        "एडहेसिव और ग्राउट एकदम असली मिला।"
+                    ],
+                    en: [
+                        "Genuine branded material with a proper bill.",
+                        "Got original adhesive and fittings, no doubts on quality."
+                    ]
+                }
+            },
+            {
+                id: "billing",
+                label: {
+                    hinglish: "Bill aur hisaab clear tha",
+                    hi: "बिल और हिसाब साफ था",
+                    en: "Clear billing"
+                },
+                sentences: {
+                    hinglish: [
+                        "Hisaab saaf hai, koi hidden charge nahi."
+                    ],
+                    hi: [
+                        "हिसाब एकदम साफ है, कोई छिपा हुआ चार्ज नहीं।"
+                    ],
+                    en: [
+                        "Billing was clear with no hidden charges."
+                    ]
+                }
+            }
+        ];
+
+        /* =========================================================================
+           4. IMPROVEMENT OPTIONS (1 to 3 Stars)
+           ========================================================================= */
+        const IMPROVEMENT_OPTIONS = [
+            {
+                id: "price_high",
+                label: {
+                    hinglish: "Rate thoda zyada laga",
+                    hi: "रेट थोड़ा ज्यादा लगा",
+                    en: "Prices felt high"
+                },
+                sentences: {
+                    hinglish: ["Rate thoda zyada laga."],
+                    hi: ["रेट थोड़ा ज्यादा लगा।"],
+                    en: ["Prices felt a bit on the higher side."]
+                }
+            },
+            {
+                id: "staff_help",
+                label: {
+                    hinglish: "Staff se zyada help nahi mili",
+                    hi: "स्टाफ से ज्यादा मदद नहीं मिली",
+                    en: "Staff could be more helpful"
+                },
+                sentences: {
+                    hinglish: ["Staff se aur help milni chahiye thi."],
+                    hi: ["स्टाफ से और मदद मिलनी चाहिए थी।"],
+                    en: ["Staff could have been more helpful."]
+                }
+            },
+            {
+                id: "design",
+                label: {
+                    hinglish: "Pasand ka design nahi mila",
+                    hi: "पसंद का डिज़ाइन नहीं मिला",
+                    en: "Didn't find my preferred design"
+                },
+                sentences: {
+                    hinglish: ["Meri pasand ka design nahi mila."],
+                    hi: ["मेरी पसंद का डिज़ाइन नहीं मिला।"],
+                    en: ["Could not find the design I was looking for."]
+                }
+            },
+            {
+                id: "delivery_late",
+                label: {
+                    hinglish: "Delivery late hui",
+                    hi: "डिलीवरी लेट हुई",
+                    en: "Delivery was late"
+                },
+                sentences: {
+                    hinglish: ["Delivery late hui."],
+                    hi: ["डिलीवरी थोड़ी लेट हुई।"],
+                    en: ["Delivery was delayed."]
+                }
+            },
+            {
+                id: "better",
+                label: {
+                    hinglish: "Aur behtar ho sakta hai",
+                    hi: "और बेहतर हो सकता है",
+                    en: "Could be better"
+                },
+                sentences: {
+                    hinglish: ["Experience aur behtar ho sakta hai."],
+                    hi: ["अनुभव और बेहतर हो सकता है।"],
+                    en: ["Overall experience could be better."]
+                }
+            }
+        ];
+
+        /* =========================================================================
+           5. TRANSLATIONS
+           ========================================================================= */
+        const TRANSLATIONS = {
+            hinglish: {
+                pageLabel: (cur, total) => `Page ${cur} of ${total}`,
+                reqLegend: "* Zaruri sawal",
+                ratingPill: (n) => `${n} / 5 Star selected`,
+                scaleLow: "1 (Kharab)",
+                scaleHigh: "5 (Bahut badhiya)",
+                q1Title: "Aapka experience batayein",
+                q1Subtitle: "Star par tap karein (sirf 30 second lagenge)",
+                s1StarHint: "Rating chunte hi aage badhein",
+                s1Honesty: "Sirf wahi chunein jo aapke saath sach me hua. Koi personal detail nahi li jaati.",
+                q2Title: "Aapne kya kharida?",
+                q2Subtitle: "Ek ya zyada chunein (optional)",
+                q3TitlePos: "Kya achha laga?",
+                q3TitleNeg: "Kya behtar ho sakta tha?",
+                q3Subtitle: "Jo sach me laga, wahi chunein",
+                q4Title: "Aapka review taiyaar hai",
+                q4Subtitle: "Niche bana review padhein aur aasaani se post karein",
+                s4Label: "Review text (badal sakte hain):",
+                s4EditHint: "Aap upar likhe shabd apni pasand se edit kar sakte hain.",
+                btnBack: "Back",
+                btnNext: "Aage badhein",
+                btnBuild: "Review banayein",
+                btnCopyPost: "Copy karke Google par post karein",
+                btnRegen: "Dobara banayein",
+                btnDirectGoogle: "Google Review page kholein",
+                clearForm: "Clear form",
+                copiedMsg: "Review copy ho gaya! Google page khul raha hai... wahan paste karke Post dabayein.",
+                copyFailMsg: "Kripya text ko select karke copy karein",
+                signinNote: "Google par review post karne ke liye sign in zaruri hai.",
+                privateFeedbackText: "Aap humein seedha bhi bata sakte hain: ",
+                whatsappLabel: "WhatsApp par message karein",
+                conjunction: "aur",
+                openings: [
+                    (items) => `Yahan se ${items} liye.`,
+                    (items) => `${items} yahin se liya.`,
+                    (items) => `Ghar ke liye ${items} kharida.`
+                ],
+                shopOpenings: [
+                    (items, shop) => `${shop} se ${items} liye.`,
+                    (items, shop) => `${shop} par ${items} ke liye aaye the.`
+                ],
+                fallbackPos: [
+                    "Achha experience raha.",
+                    "Dukaan par aakar achha laga."
+                ],
+                fallbackPosShop: (shop) => `${shop} par achha experience raha.`,
+                fallbackNeg: [
+                    "Experience theek tha, aur behtar ho sakta hai."
+                ],
+                fallbackNegShop: (shop) => `${shop} par experience aur behtar ho sakta hai.`
+            },
+
+            hi: {
+                pageLabel: (cur, total) => `पृष्ठ ${cur} / ${total}`,
+                reqLegend: "* अनिवार्य प्रश्न",
+                ratingPill: (n) => `${n} / 5 स्टार चुना गया`,
+                scaleLow: "1 (खराब)",
+                scaleHigh: "5 (बहुत बढ़िया)",
+                q1Title: "अपना अनुभव बताएं",
+                q1Subtitle: "स्टार पर टैप करें (सिर्फ 30 सेकंड लगेंगे)",
+                s1StarHint: "रेटिंग चुनकर आगे बढ़ें",
+                s1Honesty: "सिर्फ वही चुनें जो आपके साथ सच में हुआ। कोई निजी जानकारी नहीं ली जाती।",
+                q2Title: "आपने क्या खरीदा?",
+                q2Subtitle: "एक या ज्यादा चुनें (वैकल्पिक)",
+                q3TitlePos: "क्या अच्छा लगा?",
+                q3TitleNeg: "क्या बेहतर हो सकता था?",
+                q3Subtitle: "जो सच में लगा, वही चुनें",
+                q4Title: "आपका रिव्यू तैयार है",
+                q4Subtitle: "नीचे बना रिव्यू पढ़ें और आसानी से पोस्ट करें",
+                s4Label: "रिव्यू टेक्स्ट (आप बदल सकते हैं):",
+                s4EditHint: "आप ऊपर लिखे शब्दों को अपनी पसंद से बदल सकते हैं।",
+                btnBack: "पीछे",
+                btnNext: "आगे बढ़ें",
+                btnBuild: "रिव्यू देखें",
+                btnCopyPost: "कॉपी करके Google पर पोस्ट करें",
+                btnRegen: "दोबारा बनाएं",
+                btnDirectGoogle: "Google रिव्यू पेज खोलें",
+                clearForm: "फॉर्म खाली करें",
+                copiedMsg: "रिव्यू कॉपी हो गया! Google पेज खुल रहा है... वहां पेस्ट करके Post दबाएं।",
+                copyFailMsg: "कृपया टेक्स्ट को सेलेक्ट करके कॉपी करें",
+                signinNote: "Google पर रिव्यू पोस्ट करने के लिए साइन इन जरूरी है।",
+                privateFeedbackText: "आप हमें सीधे भी बता सकते हैं: ",
+                whatsappLabel: "WhatsApp पर मैसेज करें",
+                conjunction: "और",
+                openings: [
+                    (items) => `यहाँ से ${items} लिए।`,
+                    (items) => `${items} यहीं से खरीदा।`,
+                    (items) => `घर के काम के लिए ${items} लिया।`
+                ],
+                shopOpenings: [
+                    (items, shop) => `${shop} से ${items} लिए।`,
+                    (items, shop) => `${shop} पर ${items} के लिए आए थे।`
+                ],
+                fallbackPos: [
+                    "अच्छा अनुभव रहा।",
+                    "दुकान पर आकर अच्छा लगा।"
+                ],
+                fallbackPosShop: (shop) => `${shop} पर अच्छा अनुभव रहा।`,
+                fallbackNeg: [
+                    "अनुभव ठीक था, और बेहतर हो सकता है।"
+                ],
+                fallbackNegShop: (shop) => `${shop} पर अनुभव और बेहतर हो सकता है।`
+            },
+
+            en: {
+                pageLabel: (cur, total) => `Page ${cur} of ${total}`,
+                reqLegend: "* Indicates required question",
+                ratingPill: (n) => `${n} / 5 Stars selected`,
+                scaleLow: "1 (Poor)",
+                scaleHigh: "5 (Excellent)",
+                q1Title: "Rate your experience",
+                q1Subtitle: "Tap a star to begin (takes 30 seconds)",
+                s1StarHint: "Select a rating to proceed",
+                s1Honesty: "Please select only what is true for your visit. No personal data is collected.",
+                q2Title: "What did you buy?",
+                q2Subtitle: "Select one or more (optional)",
+                q3TitlePos: "What did you like?",
+                q3TitleNeg: "What could be better?",
+                q3Subtitle: "Select only what matches your experience",
+                q4Title: "Your review is ready",
+                q4Subtitle: "Preview the generated review below and easily post it",
+                s4Label: "Review text (editable):",
+                s4EditHint: "Feel free to change any words above before posting.",
+                btnBack: "Back",
+                btnNext: "Next",
+                btnBuild: "Generate review",
+                btnCopyPost: "Copy and post on Google",
+                btnRegen: "Regenerate",
+                btnDirectGoogle: "Open Google Review page",
+                clearForm: "Clear form",
+                copiedMsg: "Review copied! Opening Google page... paste it there and tap Post.",
+                copyFailMsg: "Please select the text and copy it manually.",
+                signinNote: "Google sign-in is required to post a review.",
+                privateFeedbackText: "You can also share feedback directly with us: ",
+                whatsappLabel: "Message on WhatsApp",
+                conjunction: "and",
+                openings: [
+                    (items) => `Bought ${items} from here.`,
+                    (items) => `Picked up ${items} here.`,
+                    (items) => `Got ${items} for my home here.`
+                ],
+                shopOpenings: [
+                    (items, shop) => `Bought ${items} from ${shop}.`,
+                    (items, shop) => `Visited ${shop} for ${items}.`
+                ],
+                fallbackPos: [
+                    "Had a good experience here.",
+                    "Good shop and smooth experience."
+                ],
+                fallbackPosShop: (shop) => `Had a good experience at ${shop}.`,
+                fallbackNeg: [
+                    "Experience was okay, could be better."
+                ],
+                fallbackNegShop: (shop) => `Experience at ${shop} could be better.`
+            }
+        };
+
+        /* =========================================================================
+           6. APP STATE & CORE LOGIC
+           ========================================================================= */
+        const state = {
+            lang: "hinglish",
+            step: 1,
+            rating: 0,
+            selectedItems: new Set(),
+            selectedOptions: new Set(),
+            lastGeneratedText: ""
+        };
+
+        const el = {
+            shopNameHeading: document.getElementById("shopNameHeading"),
+            shopLocationText: document.getElementById("shopLocationText"),
+            reqLegend: document.getElementById("reqLegend"),
+            activeRatingPill: document.getElementById("activeRatingPill"),
+            activeRatingText: document.getElementById("activeRatingText"),
+
+            // Question Cards
+            cards: [
+                document.getElementById("step1Card"),
+                document.getElementById("step2Card"),
+                document.getElementById("step3Card"),
+                document.getElementById("step4Card")
+            ],
+
+            // Step 1
+            q1Title: document.getElementById("q1Title"),
+            q1Subtitle: document.getElementById("q1Subtitle"),
+            starsScaleRow: document.getElementById("starsScaleRow"),
+            scaleLabelLow: document.getElementById("scaleLabelLow"),
+            scaleLabelHigh: document.getElementById("scaleLabelHigh"),
+            s1StarHint: document.getElementById("s1StarHint"),
+            s1Honesty: document.getElementById("s1Honesty"),
+            s1NextBtn: document.getElementById("s1NextBtn"),
+            s1NextBtnText: document.getElementById("s1NextBtnText"),
+
+            // Step 2
+            q2Title: document.getElementById("q2Title"),
+            q2Subtitle: document.getElementById("q2Subtitle"),
+            itemsOptionsList: document.getElementById("itemsOptionsList"),
+            s2BackBtn: document.getElementById("s2BackBtn"),
+            s2NextBtn: document.getElementById("s2NextBtn"),
+            s2NextBtnText: document.getElementById("s2NextBtnText"),
+
+            // Step 3
+            q3Title: document.getElementById("q3Title"),
+            q3Subtitle: document.getElementById("q3Subtitle"),
+            feedbackOptionsList: document.getElementById("feedbackOptionsList"),
+            s3BackBtn: document.getElementById("s3BackBtn"),
+            s3NextBtn: document.getElementById("s3NextBtn"),
+            s3NextBtnText: document.getElementById("s3NextBtnText"),
+
+            // Step 4
+            q4Title: document.getElementById("q4Title"),
+            q4Subtitle: document.getElementById("q4Subtitle"),
+            s4Label: document.getElementById("s4Label"),
+            reviewTextarea: document.getElementById("reviewTextarea"),
+            s4EditHint: document.getElementById("s4EditHint"),
+            copyPostBtn: document.getElementById("copyPostBtn"),
+            copyPostBtnText: document.getElementById("copyPostBtnText"),
+            regenBtn: document.getElementById("regenBtn"),
+            regenBtnText: document.getElementById("regenBtnText"),
+            s4BackBtn: document.getElementById("s4BackBtn"),
+            statusMsg: document.getElementById("statusMsg"),
+            statusMsgText: document.getElementById("statusMsgText"),
+            directLinkFallback: document.getElementById("directLinkFallback"),
+            directGoogleLink: document.getElementById("directGoogleLink"),
+            privateFeedbackBox: document.getElementById("privateFeedbackBox"),
+            privateFeedbackText: document.getElementById("privateFeedbackText"),
+            whatsappLink: document.getElementById("whatsappLink"),
+            s4SigninNote: document.getElementById("s4SigninNote"),
+
+            // Bottom Progress
+            progressLabel: document.getElementById("progressLabel"),
+            progressFill: document.getElementById("progressFill"),
+            clearFormBtn: document.getElementById("clearFormBtn")
+        };
+
+        function pickRandom(arr) {
+            return arr[Math.floor(Math.random() * arr.length)];
+        }
+
+        function shuffle(arr) {
+            const copy = arr.slice();
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function wordCount(str) {
+            return str.trim().split(/\s+/).filter(Boolean).length;
+        }
+
+        // Render Star Scale in Google Form linear style
+        function renderStarScale() {
+            el.starsScaleRow.innerHTML = "";
+            for (let i = 1; i <= 5; i++) {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "star-choice" + (i <= state.rating ? " active" : "");
+                btn.setAttribute("role", "radio");
+                btn.setAttribute("aria-checked", String(i === state.rating));
+                btn.setAttribute("aria-label", `${i} star`);
+
+                btn.innerHTML = `
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2.4l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.3l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"/>
+                    </svg>
+                    <span class="star-num">${i}</span>
+                `;
+
+                btn.addEventListener("click", () => {
+                    const prevHigh = state.rating >= 4;
+                    const nextHigh = i >= 4;
+                    state.rating = i;
+                    if (prevHigh !== nextHigh) {
+                        state.selectedOptions.clear();
+                    }
+                    renderStarScale();
+                    el.s1NextBtn.disabled = false;
+                    updateHeaderRating();
+
+                    // Smooth transition to step 2 after brief feedback
+                    setTimeout(() => {
+                        if (state.step === 1) {
+                            goToStep(2);
+                        }
+                    }, 260);
+                });
+
+                el.starsScaleRow.appendChild(btn);
+            }
+        }
+
+        function updateHeaderRating() {
+            const t = TRANSLATIONS[state.lang];
+            if (state.rating > 0) {
+                el.activeRatingText.textContent = t.ratingPill(state.rating);
+                el.activeRatingPill.classList.add("visible");
+            } else {
+                el.activeRatingPill.classList.remove("visible");
+            }
+        }
+
+        // Render Checkbox Options (Step 2 - Items)
+        function renderItemsList() {
+            el.itemsOptionsList.innerHTML = "";
+            BOUGHT_ITEMS.forEach((item) => {
+                const isSelected = state.selectedItems.has(item.id);
+                const row = document.createElement("div");
+                row.className = "gf-option-item";
+                row.setAttribute("role", "checkbox");
+                row.setAttribute("aria-checked", String(isSelected));
+                row.tabIndex = 0;
+
+                row.innerHTML = `
+                    <span class="gf-checkbox-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                        </svg>
+                    </span>
+                    <span class="gf-option-label">${item[state.lang]}</span>
+                `;
+
+                const toggle = () => {
+                    if (state.selectedItems.has(item.id)) {
+                        state.selectedItems.delete(item.id);
+                    } else {
+                        state.selectedItems.add(item.id);
+                    }
+                    row.setAttribute("aria-checked", String(state.selectedItems.has(item.id)));
+                };
+
+                row.addEventListener("click", toggle);
+                row.addEventListener("keydown", (e) => {
+                    if (e.key === " " || e.key === "Enter") {
+                        e.preventDefault();
+                        toggle();
+                    }
+                });
+
+                el.itemsOptionsList.appendChild(row);
+            });
+        }
+
+        function getActiveOptionList() {
+            return state.rating >= 4 ? POSITIVE_OPTIONS : IMPROVEMENT_OPTIONS;
+        }
+
+        // Render Checkbox Options (Step 3 - Feedback)
+        function renderFeedbackList() {
+            el.feedbackOptionsList.innerHTML = "";
+            const options = getActiveOptionList();
+            options.forEach((opt) => {
+                const isSelected = state.selectedOptions.has(opt.id);
+                const row = document.createElement("div");
+                row.className = "gf-option-item";
+                row.setAttribute("role", "checkbox");
+                row.setAttribute("aria-checked", String(isSelected));
+                row.tabIndex = 0;
+
+                row.innerHTML = `
+                    <span class="gf-checkbox-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                        </svg>
+                    </span>
+                    <span class="gf-option-label">${opt.label[state.lang]}</span>
+                `;
+
+                const toggle = () => {
+                    if (state.selectedOptions.has(opt.id)) {
+                        state.selectedOptions.delete(opt.id);
+                    } else {
+                        state.selectedOptions.add(opt.id);
+                    }
+                    row.setAttribute("aria-checked", String(state.selectedOptions.has(opt.id)));
+                };
+
+                row.addEventListener("click", toggle);
+                row.addEventListener("keydown", (e) => {
+                    if (e.key === " " || e.key === "Enter") {
+                        e.preventDefault();
+                        toggle();
+                    }
+                });
+
+                el.feedbackOptionsList.appendChild(row);
+            });
+        }
+
+        // Review Text Construction
+        function buildReviewOnce() {
+            const t = TRANSLATIONS[state.lang];
+            const includeShopName = Math.random() < 0.25;
+            const isPositive = state.rating >= 4;
+
+            // 1. Chosen bought items
+            const chosenItemIds = Array.from(state.selectedItems);
+            let openingSentence = "";
+            if (chosenItemIds.length > 0) {
+                const pickedItems = shuffle(chosenItemIds).slice(0, 2).map((id) => {
+                    const obj = BOUGHT_ITEMS.find((x) => x.id === id);
+                    return obj ? obj[state.lang] : "";
+                }).filter(Boolean);
+
+                const formatItem = (label) => {
+                    if (state.lang === "hi") return label;
+                    if (/^(Kota|CP)/i.test(label)) return label;
+                    return label.toLowerCase();
+                };
+
+                const formatted = pickedItems.map(formatItem);
+                const itemsText = formatted.length === 2
+                    ? `${formatted[0]} ${t.conjunction} ${formatted[1]}`
+                    : formatted[0];
+
+                const mustIncludeOpening = state.selectedOptions.size === 0 || !isPositive;
+                if (mustIncludeOpening || Math.random() < 0.75) {
+                    if (includeShopName) {
+                        openingSentence = pickRandom(t.shopOpenings)(itemsText, SHOP_CONFIG.name);
+                    } else {
+                        openingSentence = pickRandom(t.openings)(itemsText);
+                    }
+                    if (state.lang !== "hi" && openingSentence.length > 0) {
+                        openingSentence = openingSentence.charAt(0).toUpperCase() + openingSentence.slice(1);
+                    }
+                }
+            }
+
+            // 2. Chosen feedback options
+            const optionPool = getActiveOptionList().filter((opt) => state.selectedOptions.has(opt.id));
+            const pickedOptions = shuffle(optionPool).slice(0, 2);
+            const feedbackSentences = pickedOptions.map((opt) => {
+                const versions = opt.sentences[state.lang];
+                return pickRandom(versions);
+            });
+
+            // 3. Combine naturally
+            let parts = [];
+            if (openingSentence && feedbackSentences.length > 0) {
+                const combinedAll = [openingSentence, ...feedbackSentences].join(" ");
+                if (wordCount(combinedAll) <= 35) {
+                    parts = [openingSentence, ...feedbackSentences];
+                } else if (feedbackSentences.length === 2 && wordCount(feedbackSentences.join(" ")) <= 35) {
+                    parts = Math.random() < 0.5
+                        ? [openingSentence, feedbackSentences[0]]
+                        : feedbackSentences;
+                } else {
+                    parts = [openingSentence, feedbackSentences[0]];
+                }
+            } else if (feedbackSentences.length > 0) {
+                parts = feedbackSentences;
+            } else if (openingSentence) {
+                const fallbackLine = isPositive ? pickRandom(t.fallbackPos) : pickRandom(t.fallbackNeg);
+                parts = [openingSentence, fallbackLine];
+            } else {
+                if (includeShopName) {
+                    parts = [isPositive ? t.fallbackPosShop(SHOP_CONFIG.name) : t.fallbackNegShop(SHOP_CONFIG.name)];
+                } else {
+                    parts = [isPositive ? pickRandom(t.fallbackPos) : pickRandom(t.fallbackNeg)];
+                }
+            }
+
+            if (!openingSentence && parts.length === 2 && Math.random() < 0.5) {
+                parts.reverse();
+            }
+
+            return parts.join(" ").trim();
+        }
+
+        function generateReview(avoidSame) {
+            let text = buildReviewOnce();
+            if (avoidSame && text === state.lastGeneratedText) {
+                for (let tries = 0; tries < 6; tries++) {
+                    const candidate = buildReviewOnce();
+                    if (candidate !== state.lastGeneratedText) {
+                        text = candidate;
+                        break;
+                    }
+                }
+            }
+            state.lastGeneratedText = text;
+            el.reviewTextarea.value = text;
+        }
+
+        function updateTexts() {
+            const t = TRANSLATIONS[state.lang];
+
+            // Header & progress
+            el.progressLabel.textContent = t.pageLabel(state.step, 4);
+            el.progressFill.style.width = `${(state.step / 4) * 100}%`;
+            el.reqLegend.textContent = t.reqLegend;
+            el.clearFormBtn.textContent = t.clearForm;
+
+            // Step 1
+            el.q1Title.innerHTML = `${t.q1Title}<span class="req-star">*</span>`;
+            el.q1Subtitle.textContent = t.q1Subtitle;
+            el.scaleLabelLow.textContent = t.scaleLow;
+            el.scaleLabelHigh.textContent = t.scaleHigh;
+            el.s1StarHint.textContent = t.s1StarHint;
+            el.s1Honesty.textContent = t.s1Honesty;
+            el.s1NextBtnText.textContent = t.btnNext;
+
+            // Step 2
+            el.q2Title.textContent = t.q2Title;
+            el.q2Subtitle.textContent = t.q2Subtitle;
+            el.s2BackBtn.textContent = t.btnBack;
+            el.s2NextBtnText.textContent = t.btnNext;
+
+            // Step 3
+            el.q3Title.innerHTML = `${state.rating >= 4 ? t.q3TitlePos : t.q3TitleNeg}<span class="req-star">*</span>`;
+            el.q3Subtitle.textContent = t.q3Subtitle;
+            el.s3BackBtn.textContent = t.btnBack;
+            el.s3NextBtnText.textContent = t.btnBuild;
+
+            // Step 4
+            el.q4Title.textContent = t.q4Title;
+            el.q4Subtitle.textContent = t.q4Subtitle;
+            el.s4Label.textContent = t.s4Label;
+            el.s4EditHint.textContent = t.s4EditHint;
+            el.copyPostBtnText.textContent = t.btnCopyPost;
+            el.regenBtnText.textContent = t.btnRegen;
+            el.s4BackBtn.textContent = t.btnBack;
+            el.directGoogleLink.textContent = t.btnDirectGoogle;
+            el.s4SigninNote.textContent = t.signinNote;
+            el.privateFeedbackText.textContent = t.privateFeedbackText;
+            el.whatsappLink.textContent = t.whatsappLabel;
+
+            updateHeaderRating();
+            renderItemsList();
+            renderFeedbackList();
+        }
+
+        function clearStatus() {
+            el.statusMsg.className = "gf-alert gf-alert-success";
+            el.statusMsg.classList.remove("visible");
+            el.statusMsgText.textContent = "";
+            el.directLinkFallback.style.display = "none";
+        }
+
+        function goToStep(stepNumber) {
+            state.step = stepNumber;
+            clearStatus();
+
+            el.cards.forEach((card, idx) => {
+                card.classList.toggle("active", idx + 1 === stepNumber);
+            });
+
+            if (stepNumber === 4) {
+                el.privateFeedbackBox.classList.toggle("visible", state.rating >= 1 && state.rating <= 3);
+                generateReview(false);
+            }
+
+            updateTexts();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        async function copyReviewText(text) {
+            if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+                try {
+                    await navigator.clipboard.writeText(text);
+                    return true;
+                } catch (err) {
+                    // Fall through
+                }
+            }
+
+            try {
+                el.reviewTextarea.focus();
+                el.reviewTextarea.select();
+                el.reviewTextarea.setSelectionRange(0, text.length);
+                return document.execCommand("copy");
+            } catch (err) {
+                return false;
+            }
+        }
+
+        async function handleCopyAndPost() {
+            const t = TRANSLATIONS[state.lang];
+            const text = el.reviewTextarea.value.trim();
+
+            const copied = text ? await copyReviewText(text) : true;
+
+            if (copied) {
+                el.statusMsgText.textContent = t.copiedMsg;
+                el.statusMsg.className = "gf-alert gf-alert-success visible";
+                el.directLinkFallback.style.display = "none";
+
+                setTimeout(() => {
+                    window.location.href = GOOGLE_REVIEW_LINK;
+                }, SHOP_CONFIG.redirectDelayMs);
+            } else {
+                el.statusMsgText.textContent = t.copyFailMsg;
+                el.statusMsg.className = "gf-alert gf-alert-warn visible";
+                el.directLinkFallback.style.display = "block";
+                el.reviewTextarea.focus();
+                el.reviewTextarea.select();
+            }
+        }
+
+        function resetForm() {
+            state.step = 1;
+            state.rating = 0;
+            state.selectedItems.clear();
+            state.selectedOptions.clear();
+            state.lastGeneratedText = "";
+            el.s1NextBtn.disabled = true;
+            renderStarScale();
+            updateHeaderRating();
+            goToStep(1);
+        }
+
+        // Language toggle event listeners
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+            btn.addEventListener("click", () => {
+                const chosen = btn.dataset.lang;
+                if (chosen === state.lang) return;
+                state.lang = chosen;
+                document.querySelectorAll(".lang-btn").forEach((b) => {
+                    b.setAttribute("aria-pressed", String(b.dataset.lang === chosen));
+                });
+                updateTexts();
+                if (state.step === 4) {
+                    generateReview(false);
+                }
+            });
+        });
+
+        // Navigation bindings
+        el.s1NextBtn.addEventListener("click", () => {
+            if (state.rating > 0) goToStep(2);
+        });
+        el.s2BackBtn.addEventListener("click", () => goToStep(1));
+        el.s2NextBtn.addEventListener("click", () => goToStep(3));
+        el.s3BackBtn.addEventListener("click", () => goToStep(2));
+        el.s3NextBtn.addEventListener("click", () => goToStep(4));
+        el.s4BackBtn.addEventListener("click", () => goToStep(3));
+        el.regenBtn.addEventListener("click", () => {
+            clearStatus();
+            generateReview(true);
+        });
+        el.copyPostBtn.addEventListener("click", handleCopyAndPost);
+        el.clearFormBtn.addEventListener("click", resetForm);
+
+        // Initialize static data
+        el.shopNameHeading.textContent = SHOP_CONFIG.name;
+        el.shopLocationText.textContent = SHOP_CONFIG.location;
+        el.directGoogleLink.href = GOOGLE_REVIEW_LINK;
+        el.whatsappLink.href = WHATSAPP_FEEDBACK_LINK;
+
+        renderStarScale();
+        updateTexts();
+    </script>
+</body>
+
+</html>
